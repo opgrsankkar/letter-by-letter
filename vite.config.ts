@@ -1,9 +1,9 @@
 import { defineConfig } from 'vite';
-import preact from '@preact/preset-vite';
+import prefresh from '@prefresh/vite';
 
 export default defineConfig({
   root: 'src/client',
-  plugins: [preact()],
+  plugins: [prefresh()],
   build: {
     outDir: '../../dist/client',
     emptyOutDir: true,

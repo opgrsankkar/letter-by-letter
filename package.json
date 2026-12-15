@@ -16,12 +16,12 @@
     "check": "npm run typecheck && npm test && npm run test:e2e"
   },
   "dependencies": {
-    "ws": "^8.22.1"
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "@fontsource-variable/bricolage-grotesque": "^5.3.0",
     "@fontsource-variable/fraunces": "^5.3.0",
-    "@preact/preset-vite": "^2.10.6",
+    "@prefresh/vite": "^2.4.11",
     "@types/node": "^24.19.2",
     "@types/ws": "^8.18.2",
     "playwright-core": "^1.64.1",
